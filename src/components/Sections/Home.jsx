@@ -1,5 +1,5 @@
 import RevealOnScroll from "../../components/RevealOnScroll";
-import Pic from "../../assets/Pic.png";
+import Pic from "../../assets/pic.jpg";
 
 const Home = () => {
   return (
